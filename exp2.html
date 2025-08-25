@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Veg Recipe Input</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #fffbe6, #f0f7e8);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: #ffffff;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #aa994a;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 25px;
+      margin-bottom: 8px;
+      color: #5b331f;
+    }
+
+    .prompt {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .prompt span {
+      font-size: 20px;
+      margin-right: 8px;
+      color: #888;
+    }
+
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input[type="text"] {
+      padding: 10px 12px;
+      border: 1.5px solid #a0a0a0;
+      border-radius: 10px;
+      font-size: 15px;
+      background-color: #fff;
+      transition: border-color 0.3s ease;
+    }
+
+    input[type="text"]:focus {
+      border-color: #b49e4a;
+      outline: none;
+    }
+
+    .note {
+      font-size: 13px;
+      color: #888;
+      margin-top: 6px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background-color: #a99034;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 12px;
+      margin-top: 30px;
+      cursor: not-allowed;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #a2892d;
+    }
+
+    @media (max-width: 567px) {
+      .container {
+        padding: 25px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Find a Recipe</h2>
+
+    <div class="section">
+      <div class="prompt">
+        <span></span>
+        <div>To begin, enter the ingredients you have nearby:</div>
+      </div>
+      <div class="input-group">
+        <input type="text" placeholder="Vegetable 1">
+        <input type="text" placeholder="Vegetable 2">
+        <input type="text" placeholder="Vegetable 3">
+        <input type="text" placeholder="Vegetable 4">
+        <input type="text" placeholder="Vegetable 5">
+      </div>
+      <div class="note">Tip: You can enter vegetables like potato, tomato, spinach etc.</div>
+    </div>
+
+    <div class="section">
+      <div class="prompt">
+        <span>⊝</span>
+        <div>Are there ingredients you do not want to cook with?</div>
+      </div>
+      <input type="text" placeholder="Avoid these ingredients (e.g., onion, garlic)">
+    </div>
+
+    <button class="btn" disabled>Suggest Recipe</button>
+  </div>
+
+</body>
+</html>

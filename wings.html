@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wings Info</title>
+  <style>
+    body {
+      background-color: antiquewhite;
+      font-family: sans-serif;
+    }
+
+    .container {
+      background-color: rgb(184, 174, 174);
+      border-radius: 30px;
+      display: flex;
+      justify-content: space-evenly;
+      height: 666px;
+      width: 100%;
+      text-align: center;
+      align-items: center;
+      border: 2px solid pink;
+    }
+
+    #box1 {
+      border: 2px solid rgb(128, 0, 0);
+      height: 500px;
+      width: 500px;
+      background-image: url("resized_Wings.jpg");
+      border-radius: 30px;
+      background-size: cover;
+      background-position: center;
+    }
+
+    #box2 {
+      border: 2px solid rgb(128, 0, 0);
+      height: 500px;
+      width: 500px;
+      border-radius: 30px;
+      overflow-y: auto;
+      padding: 20px;
+      background-color: white;
+    }
+
+    .box2-wrapper {
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .con {
+      padding: 3px;
+      margin: 10px;
+      height: 300px;
+      display: flex;
+      flex-direction: column;
+      width: 220px;
+    }
+
+    .bu a {
+      display: block;
+      padding: 10px 20px;
+      margin: 10px;
+      background-color: brown;
+      color: white;
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    iframe {
+      border: none;
+      width: 100%;
+      height: 100%;
+    }       /* ✅ Mobile (≤576px) */
+@media (max-width: 576px) {
+  .container {
+    flex-direction: column;   /* stack vertically */
+    align-items: center;
+    height: auto;             /* let content decide height */
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  #box1 {
+    height: 300px;
+    margin: 20px;
+    width: 90%;              /* make image responsive */
+  }
+
+  .box2-wrapper {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+  }
+
+  #box2 {
+    width: 90%;
+    height: 300px;           /* adjust as needed */
+    padding: 10px;
+    overflow-y: auto;
+  }
+
+  .con {
+    width: 30%;
+    flex-direction: column;     /* keep buttons side by side on mobile */
+    justify-content: center;
+    margin-top: -10%;
+  }
+
+  .bu a {
+    flex: 1;
+    font-size: 16px;
+    padding: 12px;
+        width:100px;
+    text-align: center;
+  }
+
+  #contentFrame {
+    height: 250px;
+  }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>WINGS</h1>
+
+    <div class="box" id="box1"></div>
+
+    <div class="box2-wrapper">
+      <div class="box" id="box2">
+        <iframe id="contentFrame" srcdoc='
+          <p><strong>Chicken Wings</strong> are a popular appetizer or snack loved for their crispy skin and juicy meat.
+          They are typically marinated in flavorful mixes like garlic, soy, chili, or BBQ, then baked, grilled, or fried.</p>
+
+          <p>They can be prepared in styles like American hot wings or Indian masala wings. Their versatility makes them a party favorite.</p>
+
+          
+        '></iframe>
+      </div>
+
+      <div class="con">
+        <div class="bu">
+          <a href="ingredientscopy3.html" target="contentFrame">INGREDIENT</a>
+        </div>
+        <div class="bu">
+          <a href="index.html">BACK</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

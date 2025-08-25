@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            border:2px solid pink;
+            height:200px;
+            width:200px;
+            display:inline-block;
+        }
+        .container{
+            border: 2px solid blue;
+            background-color: antiquewhite;
+            height:1334px;
+        }
+        #box3{
+          /*  position: absolute;*/
+           /* position: relative;*/
+           position: sticky;
+          right:20px;
+          top:10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box" id="box1">box1</div>
+        <div class="box" id="box2">box2</div>
+<!-- when we have to change the postiton of box the it will change the position conatiner  -->
+           <!-- whenevr we use absoulute it will change from there postion it will not get hide like abolute and it will not take the length from conatier -->
+<div class="box" id="box3">box3</div>
+
+                <div class="box" id="box4">box4</div>
+</div>
+</body>
+</html>

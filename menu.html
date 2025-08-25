@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Menu Table</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fffaf0;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #a44a3f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+    }
+
+    table {
+      width: 90%;
+      margin: 40px auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 80px;;
+    }
+
+    th, td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+      vertical-align: middle;
+    }
+
+    th {
+      background-color: #f2d3c2;
+      color: #5a2a18;
+      font-size: 18px;
+    }
+
+    td img {
+      width: 120px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    tr:hover {
+      background-color: #f9f3f1;
+    }
+
+    a {
+      color: #a44a3f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #f4e3db;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    .btn-add{
+      background-color:  #f4e3db;
+      padding:13px;
+      margin: 10px;
+      border-radius: 12px;
+      color: black;
+      float: right;
+      width:100px;
+      margin-right: 80px;
+      border: none;
+      
+    }
+    @media(width:600px)
+    {
+      .btn-add{
+        margin-right:40px ;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Masala Tales - Food Menu</h1>
+    
+
+  </header>
+
+      <button class="btn-add"> ADD</button>
+
+  <table>
+    <tr>
+      <th>Image</th>
+      <th>Dish Name</th>
+      <th>Description</th>
+      <th>Link</th>
+    </tr>
+
+    <tr>
+      <td><img src="kebab.jpeg" alt="Kebab"></td>
+      <td>Kebab</td>
+      <td>Juicy grilled meat marinated in Indian spices.</td>
+      <td><a href="kebab.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_Wings.jpg" alt="Tandoori Chicken"></td>
+      <td>Tandoori Chicken</td>
+      <td>Smoky chicken cooked in a traditional tandoor.</td>
+      <td><a href="wings.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_popercon.jpg" alt="Popcorn Chicken"></td>
+      <td>Popcorn Chicken</td>
+      <td>Crunchy bite-sized chicken pieces.</td>
+      <td><a href="popcorn.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_chicken65.jpg" alt="Chicken 65"></td>
+      <td>Chicken 65</td>
+      <td>Spicy deep-fried chicken from South India.</td>
+      <td><a href="chicken.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_oo.jpg" alt="Sizzler"></td>
+      <td>Sizzler</td>
+      <td>Hot sizzling platter with grilled meats and veggies.</td>
+      <td><a href="tandoori.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_egg.jpg" alt="Egg Curry"></td>
+      <td>Egg Curry</td>
+      <td>Boiled eggs in a spicy gravy.</td>
+      <td><a href="egg.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_fish.jpg" alt="Fish Fry"></td>
+      <td>Fish Fry</td>
+      <td>Golden fried fish with crispy coating.</td>
+      <td><a href="fish.html">View</a></td>
+    </tr>
+
+    <tr>
+      <td><img src="resized_prawn.jpg" alt="Prawn Masala"></td>
+      <td>Prawn Masala</td>
+      <td>Spicy prawns cooked in thick masala sauce.</td>
+      <td><a href="prawn.html">View</a></td>
+    </tr>
+  </table>
+
+  <footer>
+    &copy; 2025 Masala Tales. All rights reserved.
+  </footer>
+
+</body>
+</html>

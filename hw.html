@@ -1,0 +1,152 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+       
+    </style>
+    <link rel="stylesheet" href="hw.css">
+</head>
+<body>
+    <table style="width:100%">
+        <tr>
+            <th>Firstname</th>
+            <th>Lastname</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Priya</td>
+            <td>Sharma</td>
+            <td>24</td>
+        </tr>
+        <tr>
+            <td>Arun</td>
+            <td>Singh</td>
+            <td>32</td>
+        </tr>
+        <tr>
+            <td>Sam</td>
+            <td>Watson</td>
+            <td>41</td>
+        </tr>
+    </table>
+    <br />
+    <br />
+    <table id="t01">
+        <tr class="z">
+            <th>Firstname</th>
+            <th>Lastname</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Neha </td>
+            <td>Shinde</td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td>Shraddha</td>
+            <td>jadhav</td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td>mansi</td>
+            <td>Waghmare</td>
+            <td>21</td>
+        </tr>
+    </table>
+     <br>
+     <br>
+     <table style="width:100%">
+        <tr>
+            <th>Name:</th>
+            <td>Rohan Shinde</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Telephone:</th>
+            <td>9125577854</td>
+        </tr>
+        <tr>
+            <td>8565557785</td>
+        </tr>
+    </table>
+ 
+    <br>
+    <br>
+
+        <table border=5 bordercolor=black>
+        <tr>
+            <td> First Column of Outer Table </td>
+            <td>
+                <table border=5 bordercolor=grey>
+                    <tr>
+                        <td> First row of Inner Table </td>
+                    </tr>
+                    <tr>
+                        <td> Second row of Inner Table </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+<br>
+<br>
+
+    <form>
+        <table colspan="2" class="x" >
+            <caption >Create Account </caption>
+            <tr  >
+               <th>First Name</th>
+               <th><input type="text"></th>
+               <td>Last Name</td> 
+               <td><input type="text"></td>
+            </tr>
+              <tr>
+               <th>Last Name</th>
+               <th><input type="text"></th> 
+                 <td>Gender</td> 
+               <td><input type="radio">male
+                <input type="radio">Female
+            
+            
+            </td>
+            </tr>
+                <tr>
+               <th>Age</th>
+               <th><input type="text"></th> 
+                 <td>DOB:</td>
+               <td><input type="date"></td>
+               
+            </tr>
+                <tr>
+               <th>Address</th>
+               <th><Textarea row="3" col="4"></Textarea></th> 
+             <td> <label>Course:</label></td>
+               <td>
+               
+                <select> 
+                    <option></option>
+                    <option>Java</option>
+                    <option>Python</option>
+                    <option>Data Science</option>
+                </select>
+               </td>
+            </tr>
+
+            </tr>
+                <tr>
+               <th>Set Password</th>
+               <th><input type="text"></th> 
+             <td>confirm Password</td>
+             <td><input type="password"> </td>
+            </tr>
+
+            
+
+        </table>
+        <input  class="c"type="button" value="submit" >
+    </form>
+
+</body>
+
+</html>

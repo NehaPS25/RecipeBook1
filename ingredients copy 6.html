@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingredients</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #ffd5c2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 900px;
+      width: 90%;
+      display: flex;
+      flex-direction: row; /* side by side by default */
+      gap: 30px;
+      padding: 30px;
+    }
+
+    .img-box {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .img-box img {
+      width: 100%;
+      max-width: 350px;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .content h2 {
+      color: #b44e3f;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul li {
+      padding: 10px;
+      margin: 8px 0;
+      background-color: #ffe6db;
+      border-radius: 10px;
+      font-size: 18px;
+      color: #4d2d2d;
+    }
+
+    .bu {
+      margin-top: 15px;
+    }
+
+    .bu a {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+      background-color: #b44e3f;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .bu a:hover {
+      background-color: #933d32;
+    }
+
+    /* Mobile adjustments */
+    @media screen and (max-width: 576px) {
+      .container {
+        flex-direction: column; /* switch to vertical */
+        gap: 20px;
+        padding: 20px;
+        text-align: center;
+      }
+
+      .img-box img {
+        max-width: 220px; /* smaller image for mobile */
+      }
+
+      .content h2 {
+        font-size: 20px;
+      }
+
+      ul li {
+        font-size: 15px;
+      }
+
+      .bu {
+        text-align: center;
+      }
+
+      .bu a {
+        width: 100%;   /* full width button on mobile */
+        max-width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-box">
+      <img src="resized_fish.jpg" alt="Fish Fry">
+    </div>
+    <div class="content">
+      <h2>Ingredients of Fish</h2>
+      <ul>
+        <li>1 whole fish (e.g., pomfret), cleaned and slit</li>
+        <li>1 tbsp red chili powder</li>
+        <li>1/2 tsp turmeric powder</li>
+        <li>1 tsp lemon juice</li>
+        <li>1 tbsp ginger-garlic paste</li>
+        <li>Salt to taste</li>
+        <li>Oil for frying</li>
+        <li>Curry leaves (optional)</li>
+        <li>Onion rings, lemon wedges, coriander (for garnish)</li>
+      </ul>
+      <div class="bu">
+        <a href="index.html">BACK</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

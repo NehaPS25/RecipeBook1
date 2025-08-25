@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Recipe Book</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+    .recipe {
+      background: #fff;
+      padding: 15px;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-top: 20px;
+    }
+    .favorite {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>My Personal Recipe Book</h1>
+  <div class="container">
+    <input type="text" id="title" placeholder="Recipe Title">
+    <input type="text" id="ingredients" placeholder="Ingredients (comma separated)">
+    <textarea id="steps" placeholder="Steps"></textarea>
+    <textarea id="notes" placeholder="Personal Notes"></textarea>
+    <textarea id="story" placeholder="Memory or Story Behind Recipe"></textarea>
+    <input type="number" id="servings" placeholder="Servings">
+    <button onclick="addRecipe()">Add Recipe</button>
+
+    <div id="recipe-list"></div>
+  </div>
+
+  <script>
+    const recipeList = document.getElementById('recipe-list');
+    const recipes = [];
+
+    function addRecipe() {
+      const title = document.getElementById('title').value;
+      const ingredients = document.getElementById('ingredients').value.split(',');
+      const steps = document.getElementById('steps').value;
+      const notes = document.getElementById('notes').value;
+      const story = document.getElementById('story').value;
+      const servings = document.getElementById('servings').value;
+
+      const recipe = {
+        title,
+        ingredients,
+        steps,
+        notes,
+        story,
+        servings,
+        favorite: false
+      };
+
+      recipes.push(recipe);
+      displayRecipes();
+      document.querySelectorAll('input, textarea').forEach(el => el.value = '');
+    }
+
+    function toggleFavorite(index) {
+      recipes[index].favorite = !recipes[index].favorite;
+      displayRecipes();
+    }
+
+    function displayRecipes() {
+      recipeList.innerHTML = '';
+      recipes.forEach((recipe, index) => {
+        recipeList.innerHTML += `
+          <div class="recipe">
+            <h2>${recipe.title} <span class="favorite" onclick="toggleFavorite(${index})">${recipe.favorite ? '★' : '☆'}</span></h2>
+            <p><strong>Ingredients:</strong> ${recipe.ingredients.join(', ')}</p>
+            <p><strong>Steps:</strong> ${recipe.steps}</p>
+            <p><strong>Notes:</strong> ${recipe.notes}</p>
+            <p><strong>Story:</strong> ${recipe.story}</p>
+            <p><strong>Servings:</strong> ${recipe.servings}</p>
+          </div>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>

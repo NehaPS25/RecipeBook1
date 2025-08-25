@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dish Details</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #ffd5c2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      max-width: 900px;
+      width: 90%;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 30px;
+      position: relative;
+    }
+
+    .img-box {
+      flex: 1 1 300px;
+    }
+
+    .img-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .content {
+      flex: 1 1 300px;
+    }
+
+    .content h2 {
+      color: #b44e3f;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    ul li {
+      padding: 10px;
+      margin: 8px 0;
+      background-color: #ffe6db;
+      border-radius: 10px;
+      font-size: 18px;
+      color: #4d2d2d;
+    }
+
+    .back-btn {
+      text-align: center;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .back-btn a {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #b44e3f;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .back-btn a:hover {
+      background-color: #8d3a2d;
+    }
+
+    @media screen and (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        padding: 20px;
+      }
+
+      ul li {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-box">
+      <img id="dishImage" src="" alt="Dish Image" />
+    </div>
+    <div class="content">
+      <h2 id="dishName">Dish Name</h2>
+      <ul id="ingredientList"></ul>
+    </div>
+    <div class="back-btn">
+      <a href="webpage.html">BACK</a>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const dishId = params.get("id");
+
+    const data = JSON.parse(localStorage.getItem(dishId));
+
+    if (data) {
+      document.getElementById("dishImage").src = data.image;
+      document.getElementById("dishName").textContent = data.name;
+
+      const list = document.getElementById("ingredientList");
+      data.ingredients.forEach(item => {
+        const li = document.createElement("li");
+        li.textContent = item;
+        list.appendChild(li);
+      });
+    } else {
+      document.body.innerHTML = "<p style='color:red; font-size:20px;'>Dish not found.</p>";
+    }
+  </script>
+</body>
+</html>

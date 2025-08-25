@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        body{
+            background-color: rgb(147, 107, 89);
+        }
+        #p{
+            border:2px solid rgb(147, 107, 89);
+                        border-radius: 20px;;
+           height: 500px;
+          width:450px;
+          background-color:antiquewhite ;
+              padding:20px;
+         font-size:larger;
+            margin-left: 20px;
+
+        }
+        .container{
+            background-color: burlywood;
+            text-align: center;
+            border-radius: 20px;;
+            height:700px;
+            
+        }
+        .m{
+            background-color:rgb(121, 101, 74) ;
+            padding:20px;
+            margin:10px;
+            width:100px;
+            border-radius: 20px;;
+        }
+        *{
+            margin: 6px;
+            padding:0;
+        }
+        @media(max-width:576px)
+        {
+            textarea{
+                width:60%;
+            }
+            .main{
+                width:70%;
+            }
+         
+        }
+    </Style>
+</head>
+<body>
+ <div class="container">
+    <div><h1>Write Your Note</h1></div>
+    <div class="main"><textarea name="" id="p"  placeholder="Enter your Note.........." style=""></textarea></div>
+    <button class="m">Save</button>
+ </div>
+</body>
+</html>

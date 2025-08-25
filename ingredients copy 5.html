@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ingredients</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #ffd5c2);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 900px;
+      width: 90%;
+      display: flex;
+      gap: 30px;
+      padding: 30px;
+    }
+
+    .img-box {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .img-box img {
+      width: 100%;
+      max-width: 350px;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .content {
+      flex: 1;
+    }
+
+    .content h2 {
+      color: #b44e3f;
+      margin-bottom: 20px;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul li {
+      padding: 10px;
+      margin: 8px 0;
+      background-color: #ffe6db;
+      border-radius: 10px;
+      font-size: 18px;
+      color: #4d2d2d;
+    }
+
+    .bu {
+      margin-top: 20px;
+    }
+
+    .bu a {
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 10px;
+      background-color: #b44e3f;
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .bu a:hover {
+      background-color: #933d32;
+    }
+
+    /* Tablet (<=768px) */
+    @media screen and (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+      }
+
+      ul li {
+        font-size: 16px;
+      }
+    }
+
+    /* Mobile (<=576px) */
+    @media screen and (max-width: 576px) {
+      body {
+        align-items: flex-start; /* let content go from top */
+      }
+
+      .container {
+        flex-direction: column;
+        padding: 15px;
+        gap: 20px;
+        width: 95%;  /* use more width on small screens */
+      }
+
+      .img-box {
+        order: 1;       /* image comes first */
+      }
+
+      .content {
+        order: 2;       /* text comes second */
+        width: 100%;
+        text-align: center;
+      }
+
+      .img-box img {
+        max-width: 220px;
+        width: 100%;
+      }
+
+      .content h2 {
+        font-size: 18px;
+      }
+
+      ul li {
+        font-size: 14px;
+        text-align: left;
+      }
+
+      .bu {
+        text-align: center;
+      }
+
+      .bu a {
+        width: 100%;
+        max-width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="img-box">
+      <img src="resized_oo.jpg" alt="Tandoori Kebab">
+    </div>
+    <div class="content">
+      <h2>Ingredients of Tandoor Sizzler</h2>
+      <ul>
+        <li>Boneless Chicken</li>
+        <li>Thick Yogurt (Dahi)</li>
+        <li>Ginger-Garlic Paste</li>
+        <li>Red Chili Powder</li>
+        <li>Turmeric Powder</li>
+        <li>Coriander & Cumin Powder</li>
+        <li>Garam Masala</li>
+        <li>Lemon Juice</li>
+        <li>Salt to Taste</li>
+        <li>Mustard Oil</li>
+      </ul>
+      <div class="bu">
+        <a href="index.html">BACK</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

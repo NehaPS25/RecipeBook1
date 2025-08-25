@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex demo</title>
+    <style>
+        .box{
+            border:2px solid rgb(128, 0, 0);
+            height:150px;
+            width:100px;
+            background-image: url("images.png");
+             
+        }
+        .container{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            height:244px;
+            width:100%;
+            text-align: center;
+          
+            align-items:center;
+            border:2px solid pink;
+        }
+    
+        p{
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="box" id="box">
+        
+        <p>You don’t need to wait for permission to succeed</p>
+    
+    </div>
+        <div class="box" id="box1"><p>Sometimes, success means being the first to fail</p></div>
+            <div class="box" id="box2"><p>It’s all about daily, consistent action</p></div>
+                <div class="box" id="box3"><p>Sometimes, you have to make sacrifices to succeed</p></div>
+                <div class="box" id="box4"><p> Your mindset is everything</p></div>
+                <div class="box" id="box5"><p>Only listen to those who are already where you want to be</p></div>
+</div>
+</body>
+</html>

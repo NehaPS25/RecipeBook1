@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recipe Box Generator</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fff1e6, #ffd5c2);
+      padding: 30px;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #8B3E2F;
+    }
+
+    .form-section {
+      max-width: 500px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 20px;
+      border: 2px solid #A0522D;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-section input,
+    .form-section textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border: 1px solid #A0522D;
+      font-size: 15px;
+    }
+
+    .form-section button {
+      background-color: #D2691E;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 15px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .box {
+      width: 300px;
+      background: #fff;
+      padding: 15px;
+      border-radius: 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin: 20px;
+      display: inline-block;
+      vertical-align: top;
+    }
+
+    .box img {
+      width: 100%;
+      border-radius: 15px;
+      cursor: pointer;
+    }
+
+    .box h3 {
+      text-align: center;
+      color: #3E2723;
+    }
+
+    .box ul {
+      font-size: 14px;
+      padding-left: 20px;
+    }
+
+    .box ul li {
+      margin-bottom: 5px;
+    }
+
+    .box-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <h1>Add Your Dish</h1>
+  <div class="form-section">
+    <input type="text" id="dishName" placeholder="Enter dish name" required>
+    <textarea id="ingredients" rows="4" placeholder="List ingredients (comma-separated)" required></textarea>
+    <input type="file" id="imageUpload" accept="image/*" required>
+    <button onclick="generateBox()">Generate Box</button>
+  </div>
+
+  <div class="box-container" id="boxes"></div>
+
+  <script>
+    function generateBox() {
+      const name = document.getElementById("dishName").value;
+      const ingredientsRaw = document.getElementById("ingredients").value;
+      const imageInput = document.getElementById("imageUpload");
+
+      if (!name || !ingredientsRaw || imageInput.files.length === 0) {
+        alert("Please fill all fields and upload an image.");
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function () {
+        const imageData = reader.result;
+        const ingredients = ingredientsRaw.split(",").map(item => item.trim());
+        const dishId = `dish-${Date.now()}`;
+
+        // Save to localStorage
+        localStorage.setItem(dishId, JSON.stringify({
+          name,
+          image: imageData,
+          ingredients
+        }));
+
+        // Create the box
+        const newBox = document.createElement("div");
+        newBox.className = "box";
+        newBox.innerHTML = `
+          <a href="dish.html?id=${dishId}">
+            <img src="${imageData}" alt="${name}">
+          </a>
+          <h3>${name}</h3>
+          <ul>${ingredients.map(item => `<li>${item}</li>`).join("")}</ul>
+        `;
+        document.getElementById("boxes").appendChild(newBox);
+
+        // Reset form
+        document.getElementById("dishName").value = "";
+        document.getElementById("ingredients").value = "";
+        document.getElementById("imageUpload").value = "";
+      };
+      reader.readAsDataURL(imageInput.files[0]);
+    }
+  </script>
+</body>
+</html>

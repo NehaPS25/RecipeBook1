@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Your Dish</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .container2 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .n {
+      font-size: 32px;
+      color: #8B4513;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 2px #d2a679;
+    }
+
+    .form-section {
+      width: 100%;
+      max-width: 500px;
+      background-color: #fff8f0;
+      padding: 30px 35px;
+      border-radius: 20px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      border: 2px solid #c77c4d;
+      transition: transform 0.3s ease;
+    }
+
+    .form-section:hover {
+      transform: scale(1.02);
+    }
+
+    .form-section label {
+      font-weight: bold;
+      color: #5c2e0c;
+      display: block;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .form-section input[type="text"],
+    .form-section textarea,
+    .form-section input[type="file"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: 1.5px solid #a95f2b;
+      border-radius: 12px;
+      font-size: 15px;
+      background-color: #fff;
+      color: #3E2723;
+      transition: border-color 0.3s;
+    }
+
+    .form-section input:focus,
+    .form-section textarea:focus {
+      border-color: #ff7043;
+      outline: none;
+    }
+
+    .form-section button {
+      background: linear-gradient(to right, #e76f51, #d84315);
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 12px;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: not-allowed;
+      opacity: 0.8;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: opacity 0.3s ease;
+    }
+
+    .form-section button:hover {
+      opacity: 1;
+    }
+
+    @media (max-width: 576px) {
+      .form-section {
+        padding: 25px 20px;
+        width:90%;
+      }
+      .form-section input[type="text"],
+    .form-section textarea,
+    .form-section input[type="file"]{
+        width: 90%;
+       
+      }
+
+      .n {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section>
+    <div class="container2">
+      <h1 class="n">Add Your Dish</h1>
+      <form class="form-section">
+        <label for="dishName">Dish Name:</label>
+        <input type="text" id="dishName" placeholder="Enter dish name">
+
+        <label for="ingredients">Ingredients:</label>
+        <textarea id="ingredients" rows="5" placeholder="List ingredients here..."></textarea>
+
+        <label for="imageUpload">Upload Image:</label>
+        <input type="file" id="imageUpload" accept="image/*">
+
+        <button type="submit" disabled>Submit (JS or backend required)</button>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
